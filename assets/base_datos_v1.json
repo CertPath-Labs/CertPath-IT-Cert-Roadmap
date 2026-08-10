@@ -1,0 +1,3197 @@
+﻿{
+    "certificaciones": [
+        {
+            "id": "aws-clf-c02",
+            "nombre": "AWS Certified Cloud Practitioner",
+            "proveedor": "Amazon Web Services",
+            "nivel": "Principiante",
+            "area": "Cloud",
+            "precio_usd": 100,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno"
+            ],
+            "descripcion_corta": "Certificación de entrada que valida el entendimiento general de la nube AWS, sus servicios y su modelo de facturación. Ideal como primer paso para perfiles no técnicos o técnicos que empiezan en cloud.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos de la nube",
+                    "peso_porcentaje": 24,
+                    "temas_clave": [
+                        "value proposition de AWS",
+                        "modelos de despliegue",
+                        "economía de la nube"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad y cumplimiento",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "modelo de responsabilidad compartida",
+                        "IAM básico",
+                        "recursos de compliance"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Tecnología en la nube",
+                    "peso_porcentaje": 34,
+                    "temas_clave": [
+                        "servicios core (EC2, S3, RDS)",
+                        "métodos de despliegue",
+                        "arquitectura global"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Facturación y soporte",
+                    "peso_porcentaje": 12,
+                    "temas_clave": [
+                        "modelos de precios",
+                        "AWS Organizations",
+                        "planes de soporte"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "AWS Certified Cloud Practitioner Exam Guide",
+                    "tipo": "Documentación",
+                    "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/"
+                },
+                {
+                    "nombre": "AWS Skill Builder - Cloud Practitioner Essentials",
+                    "tipo": "Curso Oficial",
+                    "url": "https://skillbuilder.aws/"
+                },
+                {
+                    "nombre": "AWS Cloud Quest: Cloud Practitioner",
+                    "tipo": "Laboratorio",
+                    "url": "https://aws.amazon.com/training/digital/aws-cloud-quest/"
+                }
+            ]
+        },
+        {
+            "id": "aws-saa-c03",
+            "nombre": "AWS Certified Solutions Architect - Associate",
+            "proveedor": "Amazon Web Services",
+            "nivel": "Asociado",
+            "area": "Cloud",
+            "precio_usd": 150,
+            "duracion_examen_minutos": 130,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 1 año de experiencia práctica con AWS"
+            ],
+            "descripcion_corta": "Valida la capacidad de diseñar arquitecturas distribuidas y resilientes en AWS. Es una de las certificaciones cloud más demandadas por empresas y reclutadores.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Diseño de arquitecturas seguras",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "IAM",
+                        "VPC",
+                        "Security Groups",
+                        "KMS"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Diseño de arquitecturas resilientes",
+                    "peso_porcentaje": 26,
+                    "temas_clave": [
+                        "Multi-AZ",
+                        "Auto Scaling",
+                        "Elastic Load Balancing",
+                        "Disaster Recovery"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Diseño de arquitecturas de alto rendimiento",
+                    "peso_porcentaje": 24,
+                    "temas_clave": [
+                        "EC2",
+                        "S3",
+                        "RDS",
+                        "DynamoDB",
+                        "Caching"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Diseño de arquitecturas coste-eficientes",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Reserved Instances",
+                        "Spot Instances",
+                        "S3 Storage Classes",
+                        "Cost Explorer"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "AWS Certified Solutions Architect - Associate Exam Guide",
+                    "tipo": "Documentación",
+                    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+                },
+                {
+                    "nombre": "AWS Skill Builder - SAA-C03 Official Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://skillbuilder.aws/"
+                },
+                {
+                    "nombre": "AWS Cloud Quest",
+                    "tipo": "Laboratorio",
+                    "url": "https://aws.amazon.com/training/digital/aws-cloud-quest/"
+                }
+            ]
+        },
+        {
+            "id": "aws-dva-c02",
+            "nombre": "AWS Certified Developer - Associate",
+            "proveedor": "Amazon Web Services",
+            "nivel": "Asociado",
+            "area": "Cloud",
+            "precio_usd": 150,
+            "duracion_examen_minutos": 130,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 1 año de experiencia desarrollando y manteniendo aplicaciones en AWS"
+            ],
+            "descripcion_corta": "Certifica competencias en el desarrollo, despliegue y depuración de aplicaciones nativas de la nube en AWS. Enfocada en desarrolladores más que en arquitectos de infraestructura.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Desarrollo con servicios de AWS",
+                    "peso_porcentaje": 32,
+                    "temas_clave": [
+                        "Lambda",
+                        "API Gateway",
+                        "DynamoDB",
+                        "S3 SDK"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad",
+                    "peso_porcentaje": 26,
+                    "temas_clave": [
+                        "IAM roles",
+                        "Cognito",
+                        "gestión de secretos",
+                        "encriptación"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Despliegue",
+                    "peso_porcentaje": 24,
+                    "temas_clave": [
+                        "CI/CD",
+                        "CodePipeline",
+                        "CodeDeploy",
+                        "SAM"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Resolución de problemas y optimización",
+                    "peso_porcentaje": 18,
+                    "temas_clave": [
+                        "CloudWatch",
+                        "X-Ray",
+                        "manejo de errores",
+                        "logging"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "AWS Certified Developer - Associate Exam Guide",
+                    "tipo": "Documentación",
+                    "url": "https://aws.amazon.com/certification/certified-developer-associate/"
+                },
+                {
+                    "nombre": "AWS Skill Builder - Developer Associate Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://skillbuilder.aws/"
+                },
+                {
+                    "nombre": "AWS Builder Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://aws.amazon.com/training/digital/"
+                }
+            ]
+        },
+        {
+            "id": "azure-fundamentals-az900",
+            "nombre": "Microsoft Certified: Azure Fundamentals",
+            "proveedor": "Microsoft",
+            "nivel": "Principiante",
+            "area": "Cloud",
+            "precio_usd": 99,
+            "duracion_examen_minutos": 60,
+            "requisitos_previos": [
+                "Ninguno"
+            ],
+            "descripcion_corta": "Certificación de entrada ideal para introducirse en conceptos de la nube y en el ecosistema Azure. Sirve como base antes de certificaciones de rol más avanzadas.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos de la nube",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "modelos de servicio",
+                        "modelos de despliegue",
+                        "beneficios de la nube"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Arquitectura y servicios de Azure",
+                    "peso_porcentaje": 35,
+                    "temas_clave": [
+                        "regiones",
+                        "recursos",
+                        "cómputo",
+                        "redes",
+                        "almacenamiento"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión y gobernanza en Azure",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "Azure Portal",
+                        "Azure Policy",
+                        "monitorización",
+                        "cumplimiento"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Precios y soporte",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "calculadora de precios",
+                        "SLA",
+                        "planes de soporte"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Microsoft Learn - AZ-900 Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
+                },
+                {
+                    "nombre": "Microsoft Learn - Azure Fundamentals Learning Path",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/"
+                },
+                {
+                    "nombre": "Microsoft Learn Sandbox",
+                    "tipo": "Laboratorio",
+                    "url": "https://learn.microsoft.com/en-us/training/support/faq"
+                }
+            ]
+        },
+        {
+            "id": "azure-administrator-az104",
+            "nombre": "Microsoft Certified: Azure Administrator Associate",
+            "proveedor": "Microsoft",
+            "nivel": "Asociado",
+            "area": "Cloud",
+            "precio_usd": 165,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 6 meses de experiencia administrando Azure y conocimientos previos equivalentes a AZ-900"
+            ],
+            "descripcion_corta": "Certifica habilidades para implementar, gestionar y monitorizar entornos en Microsoft Azure. Es una de las certificaciones asociadas más solicitadas para roles de administración cloud.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Gestión de identidades y gobernanza",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Azure AD",
+                        "RBAC",
+                        "suscripciones",
+                        "políticas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Implementación y gestión del almacenamiento",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Storage Accounts",
+                        "Blob Storage",
+                        "Azure Files"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Despliegue y gestión de recursos de cómputo",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "VMs",
+                        "contenedores",
+                        "App Services"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Configuración y gestión de redes virtuales",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "VNets",
+                        "NSGs",
+                        "Load Balancer",
+                        "VPN Gateway"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Monitorización y mantenimiento de recursos",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Azure Monitor",
+                        "backups",
+                        "Azure Site Recovery"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Microsoft Learn - AZ-104 Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+                },
+                {
+                    "nombre": "Microsoft Learn - Azure Administrator Learning Path",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learn.microsoft.com/en-us/training/courses/az-104t00"
+                },
+                {
+                    "nombre": "Microsoft Learn Sandbox - AZ-104",
+                    "tipo": "Laboratorio",
+                    "url": "https://learn.microsoft.com/en-us/training/support/faq"
+                }
+            ]
+        },
+        {
+            "id": "gcp-ace",
+            "nombre": "Google Cloud Associate Cloud Engineer",
+            "proveedor": "Google Cloud",
+            "nivel": "Asociado",
+            "area": "Cloud",
+            "precio_usd": 125,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 6 meses de experiencia práctica con Google Cloud"
+            ],
+            "descripcion_corta": "Certifica la capacidad de desplegar aplicaciones, monitorizar operaciones y gestionar recursos en Google Cloud Platform. Certificación de referencia para quienes empiezan a trabajar con GCP.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Configuración del entorno cloud",
+                    "peso_porcentaje": 18,
+                    "temas_clave": [
+                        "proyectos",
+                        "facturación",
+                        "gcloud CLI",
+                        "Cloud SDK"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Planificación y configuración de soluciones",
+                    "peso_porcentaje": 16,
+                    "temas_clave": [
+                        "Compute Engine",
+                        "GKE",
+                        "App Engine",
+                        "Cloud Storage"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Despliegue e implementación",
+                    "peso_porcentaje": 22,
+                    "temas_clave": [
+                        "Deployment Manager",
+                        "instancias",
+                        "Cloud Functions"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Operación y gestión de soluciones",
+                    "peso_porcentaje": 24,
+                    "temas_clave": [
+                        "IAM",
+                        "Stackdriver/Cloud Monitoring",
+                        "Cloud SQL"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Configuración de acceso y seguridad",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "cuentas de servicio",
+                        "políticas de IAM",
+                        "roles personalizados"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Google Cloud Associate Cloud Engineer Exam Guide",
+                    "tipo": "Documentación",
+                    "url": "https://cloud.google.com/certification/cloud-engineer"
+                },
+                {
+                    "nombre": "Google Cloud Skills Boost - Cloud Engineer Learning Path",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.cloudskillsboost.google/paths"
+                },
+                {
+                    "nombre": "Google Cloud Skills Boost Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.cloudskillsboost.google/"
+                }
+            ]
+        },
+        {
+            "id": "hashicorp-terraform-associate",
+            "nombre": "HashiCorp Certified: Terraform Associate",
+            "proveedor": "HashiCorp",
+            "nivel": "Asociado",
+            "area": "DevOps",
+            "precio_usd": 70.5,
+            "duracion_examen_minutos": 60,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: experiencia básica con IaC y línea de comandos"
+            ],
+            "descripcion_corta": "Certifica conocimientos fundamentales de Infrastructure as Code con Terraform. Muy solicitada en perfiles DevOps y Cloud por su enfoque multi-proveedor.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos de IaC",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "beneficios de IaC",
+                        "flujo de trabajo Terraform"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Uso de Terraform CLI",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "init",
+                        "plan",
+                        "apply",
+                        "destroy",
+                        "state"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Módulos y configuración",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "variables",
+                        "outputs",
+                        "módulos reutilizables",
+                        "providers"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión del estado",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "remote state",
+                        "state locking",
+                        "workspaces"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Terraform Cloud y colaboración",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Terraform Cloud",
+                        "control de versiones",
+                        "políticas Sentinel"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "HashiCorp Certified: Terraform Associate Study Guide",
+                    "tipo": "Documentación",
+                    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-associate-tf"
+                },
+                {
+                    "nombre": "HashiCorp Learn - Terraform Associate Track",
+                    "tipo": "Curso Oficial",
+                    "url": "https://developer.hashicorp.com/terraform/tutorials"
+                },
+                {
+                    "nombre": "Terraform Interactive Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://developer.hashicorp.com/terraform/tutorials/cli"
+                }
+            ]
+        },
+        {
+            "id": "cka-kubernetes",
+            "nombre": "Certified Kubernetes Administrator (CKA)",
+            "proveedor": "The Linux Foundation / CNCF",
+            "nivel": "Profesional",
+            "area": "DevOps",
+            "precio_usd": 445,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: experiencia previa administrando clústeres Kubernetes en producción"
+            ],
+            "descripcion_corta": "Examen 100% práctico que certifica competencias reales en la administración de clústeres Kubernetes. Es la certificación más reconocida y exigente en el ecosistema de orquestación de contenedores.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitectura de clústeres",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "RBAC",
+                        "instalación con kubeadm",
+                        "gestión del ciclo de vida"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Workloads y planificación",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Deployments",
+                        "ConfigMaps",
+                        "Secrets",
+                        "escalado"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Servicios y redes",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "CNI",
+                        "Services",
+                        "Ingress",
+                        "NetworkPolicies"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Almacenamiento",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "PersistentVolumes",
+                        "StorageClasses",
+                        "volúmenes dinámicos"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Troubleshooting",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "logs de clúster",
+                        "diagnóstico de nodos",
+                        "diagnóstico de aplicaciones"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CKA Exam Curriculum",
+                    "tipo": "Documentación",
+                    "url": "https://github.com/cncf/curriculum"
+                },
+                {
+                    "nombre": "Kubernetes and Cloud Native Associate (KCNA) Course - Linux Foundation",
+                    "tipo": "Curso Oficial",
+                    "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/"
+                },
+                {
+                    "nombre": "Killer.sh CKA Simulator",
+                    "tipo": "Laboratorio",
+                    "url": "https://killer.sh/"
+                }
+            ]
+        },
+        {
+            "id": "rhcs-ansible-ex467",
+            "nombre": "Red Hat Certified Specialist in Ansible Automation",
+            "proveedor": "Red Hat",
+            "nivel": "Profesional",
+            "area": "DevOps",
+            "precio_usd": 500,
+            "duracion_examen_minutos": 150,
+            "requisitos_previos": [
+                "Recomendado: RHCSA (EX200)",
+                "Recomendado: experiencia previa con Ansible en entornos de producción"
+            ],
+            "descripcion_corta": "Examen práctico que certifica la capacidad de automatizar tareas de administración de sistemas usando Ansible Automation Platform. Certificación de especialización dentro de la ruta de arquitecto Red Hat.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Instalación y configuración de Ansible",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Ansible Automation Platform",
+                        "inventarios",
+                        "configuración básica"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Creación de playbooks",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "tasks",
+                        "handlers",
+                        "variables",
+                        "templates Jinja2"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Roles y colecciones",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "Ansible Galaxy",
+                        "roles reutilizables",
+                        "collections"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización avanzada",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "vaults",
+                        "manejo de errores",
+                        "delegación de tareas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización a escala",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "Automation Controller",
+                        "workflows",
+                        "credenciales centralizadas"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Red Hat Certified Specialist in Ansible Automation (EX467) Exam",
+                    "tipo": "Documentación",
+                    "url": "https://www.redhat.com/en/services/certification/rhcs-ansible-automation"
+                },
+                {
+                    "nombre": "Red Hat Ansible Automation Platform Automation (DO374/DO447)",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.redhat.com/en/services/training/do374-red-hat-ansible-automation-platform-automation-for-network-devops"
+                },
+                {
+                    "nombre": "Red Hat Learning Subscription Labs - Ansible",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.redhat.com/en/services/training/learning-subscription"
+                }
+            ]
+        },
+        {
+            "id": "docker-dca",
+            "nombre": "Docker Certified Associate (DCA)",
+            "proveedor": "Mirantis / Docker",
+            "nivel": "Asociado",
+            "area": "DevOps",
+            "precio_usd": 195,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 6-12 meses de experiencia práctica con Docker"
+            ],
+            "descripcion_corta": "Certifica competencias fundamentales en contenerización con Docker, desde la creación de imágenes hasta la orquestación con Swarm. Buena base previa antes de especializarse en Kubernetes.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Orquestación",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "Docker Swarm",
+                        "servicios",
+                        "escalado de servicios"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de imágenes y registro",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Dockerfile",
+                        "capas de imágenes",
+                        "Docker Trusted Registry"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Instalación y configuración",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Docker Engine",
+                        "runtime",
+                        "arquitectura de nodos"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Redes",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "bridge networks",
+                        "overlay networks",
+                        "port mapping"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Docker Content Trust",
+                        "aislamiento de contenedores",
+                        "control de acceso"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Almacenamiento y volúmenes",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "volumes",
+                        "bind mounts",
+                        "drivers de almacenamiento"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Docker Certified Associate Exam Guide",
+                    "tipo": "Documentación",
+                    "url": "https://training.mirantis.com/certification/dca-certification-exam/"
+                },
+                {
+                    "nombre": "Docker Official Curriculum",
+                    "tipo": "Curso Oficial",
+                    "url": "https://training.mirantis.com/self-paced-training/"
+                },
+                {
+                    "nombre": "Docker Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.docker.com/101-tutorial/"
+                }
+            ]
+        },
+        {
+            "id": "comptia-security-plus-sy0-701",
+            "nombre": "CompTIA Security+ (SY0-701)",
+            "proveedor": "CompTIA",
+            "nivel": "Asociado",
+            "area": "Ciberseguridad",
+            "precio_usd": 404,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: CompTIA Network+ y 2 años de experiencia en IT con enfoque en seguridad"
+            ],
+            "descripcion_corta": "Certificación neutral de proveedor considerada estándar de entrada en ciberseguridad. Reconocida por el Departamento de Defensa de EE.UU. (DoD 8570).",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Amenazas, ataques y vulnerabilidades",
+                    "peso_porcentaje": 24,
+                    "temas_clave": [
+                        "malware",
+                        "ingeniería social",
+                        "vulnerabilidades de red"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Arquitectura y diseño",
+                    "peso_porcentaje": 21,
+                    "temas_clave": [
+                        "zero trust",
+                        "segmentación de red",
+                        "seguridad en la nube"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Implementación",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "PKI",
+                        "protocolos seguros",
+                        "gestión de identidades"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Operaciones e incident response",
+                    "peso_porcentaje": 16,
+                    "temas_clave": [
+                        "SIEM",
+                        "forense digital",
+                        "respuesta a incidentes"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gobernanza, riesgo y cumplimiento",
+                    "peso_porcentaje": 14,
+                    "temas_clave": [
+                        "marcos normativos",
+                        "políticas de seguridad",
+                        "gestión de riesgos"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CompTIA Security+ Certification Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.comptia.org/certifications/security"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Learn for Security+",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.comptia.org/training/certmaster-learn/security"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Labs for Security+",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.comptia.org/training/certmaster-labs/security"
+                }
+            ]
+        },
+        {
+            "id": "comptia-cysa-plus",
+            "nombre": "CompTIA Cybersecurity Analyst (CySA+)",
+            "proveedor": "CompTIA",
+            "nivel": "Profesional",
+            "area": "Ciberseguridad",
+            "precio_usd": 404,
+            "duracion_examen_minutos": 165,
+            "requisitos_previos": [
+                "Recomendado: CompTIA Security+",
+                "Recomendado: 4 años de experiencia práctica en seguridad informática"
+            ],
+            "descripcion_corta": "Certificación orientada a analistas de seguridad enfocada en detección de amenazas mediante análisis de datos y comportamiento. Cubre operaciones de un SOC (Security Operations Center).",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Operaciones de seguridad",
+                    "peso_porcentaje": 33,
+                    "temas_clave": [
+                        "threat intelligence",
+                        "análisis de tráfico",
+                        "hardening de sistemas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de vulnerabilidades",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "escaneo de vulnerabilidades",
+                        "priorización de riesgos",
+                        "gestión de parches"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Respuesta a incidentes y gestión",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "playbooks de IR",
+                        "forense digital",
+                        "análisis de causa raíz"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gobernanza, riesgo y cumplimiento",
+                    "peso_porcentaje": 17,
+                    "temas_clave": [
+                        "marcos de control",
+                        "políticas de seguridad",
+                        "auditorías"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CompTIA CySA+ Certification Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.comptia.org/certifications/cybersecurity-analyst"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Learn for CySA+",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.comptia.org/training/certmaster-learn/cysa"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Labs for CySA+",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.comptia.org/training/certmaster-labs/cysa"
+                }
+            ]
+        },
+        {
+            "id": "ine-ejpt",
+            "nombre": "Junior Penetration Tester (eJPT)",
+            "proveedor": "INE (eLearnSecurity)",
+            "nivel": "Principiante",
+            "area": "Ciberseguridad",
+            "precio_usd": 200,
+            "duracion_examen_minutos": 172800,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos básicos de redes y sistemas operativos"
+            ],
+            "descripcion_corta": "Certificación práctica de entrada al pentesting, con examen basado en un entorno real simulado. Excelente puerta de entrada para quienes buscan iniciarse en Red Team.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Assessment methodologies",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "fases del pentesting",
+                        "recolección de información",
+                        "planificación"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Host and network auditing",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "escaneo de puertos",
+                        "enumeración de servicios",
+                        "Nmap"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Explotación de vulnerabilidades",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "Metasploit",
+                        "explotación web básica",
+                        "escalada de privilegios"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Post-explotación y reporting",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "pivoting básico",
+                        "persistencia",
+                        "redacción de informes"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "eJPT Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://ine.com/certifications/ejpt-certification"
+                },
+                {
+                    "nombre": "INE Penetration Testing Student (PTS) Learning Path",
+                    "tipo": "Curso Oficial",
+                    "url": "https://ine.com/learning/paths/penetration-testing-student"
+                },
+                {
+                    "nombre": "INE Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://ine.com/"
+                }
+            ]
+        },
+        {
+            "id": "tcm-pnpt",
+            "nombre": "Practical Network Penetration Tester (PNPT)",
+            "proveedor": "TCM Security",
+            "nivel": "Profesional",
+            "area": "Ciberseguridad",
+            "precio_usd": 399,
+            "duracion_examen_minutos": 7200,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: eJPT o experiencia equivalente en pentesting básico"
+            ],
+            "descripcion_corta": "Certificación 100% práctica que simula una auditoría de red real de principio a fin, incluyendo informe y presentación oral de hallazgos. Muy valorada por su enfoque realista frente a exámenes teóricos.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Open Source Intelligence (OSINT)",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "recolección pasiva",
+                        "footprinting",
+                        "OSINT de empleados"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Explotación de Active Directory",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "Kerberoasting",
+                        "movimiento lateral",
+                        "escalada de privilegios en AD"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Explotación de red externa e interna",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "explotación de servicios",
+                        "pivoting",
+                        "post-explotación"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Reporting y defensa oral",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "informe ejecutivo",
+                        "informe técnico",
+                        "debrief con el cliente"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "PNPT Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://certifications.tcm-sec.com/pnpt/"
+                },
+                {
+                    "nombre": "Practical Ethical Hacking Course - TCM Security",
+                    "tipo": "Curso Oficial",
+                    "url": "https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course"
+                },
+                {
+                    "nombre": "PNPT Practice Lab (Active Directory)",
+                    "tipo": "Laboratorio",
+                    "url": "https://certifications.tcm-sec.com/pnpt/"
+                }
+            ]
+        },
+        {
+            "id": "eccouncil-ceh",
+            "nombre": "EC-Council Certified Ethical Hacker (CEH)",
+            "proveedor": "EC-Council",
+            "nivel": "Profesional",
+            "area": "Ciberseguridad",
+            "precio_usd": 1199,
+            "duracion_examen_minutos": 240,
+            "requisitos_previos": [
+                "Curso oficial EC-Council",
+                "Alternativa: 2 años de experiencia en seguridad de la información (con aprobación)"
+            ],
+            "descripcion_corta": "Certificación ampliamente reconocida a nivel corporativo que cubre metodologías y herramientas de hacking ético. Combina un examen teórico y, opcionalmente, una versión práctica (CEH Practical).",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Reconocimiento y escaneo",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "footprinting",
+                        "escaneo de redes",
+                        "enumeración"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Análisis de vulnerabilidades y hacking de sistemas",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "análisis de vulnerabilidades",
+                        "escalada de privilegios",
+                        "malware"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Ataques a redes y aplicaciones",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "sniffing",
+                        "ingeniería social",
+                        "hacking web",
+                        "inyección SQL"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad inalámbrica y móvil",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "ataques a Wi-Fi",
+                        "hacking de dispositivos móviles",
+                        "IoT"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Cloud, criptografía y evasión",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "hacking en la nube",
+                        "criptografía",
+                        "evasión de IDS/firewalls"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CEH Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+                },
+                {
+                    "nombre": "CEH Official Training Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+                },
+                {
+                    "nombre": "CEH Practical iLabs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.eccouncil.org/train-certify/ceh-practical/"
+                }
+            ]
+        },
+        {
+            "id": "offsec-oscp",
+            "nombre": "Offensive Security Certified Professional (OSCP)",
+            "proveedor": "Offensive Security (OffSec)",
+            "nivel": "Profesional",
+            "area": "Ciberseguridad",
+            "precio_usd": 1649,
+            "duracion_examen_minutos": 1440,
+            "requisitos_previos": [
+                "Recomendado: curso PEN-200 (incluido en la matrícula)",
+                "Recomendado: conocimientos sólidos de Linux, redes y scripting básico"
+            ],
+            "descripcion_corta": "Una de las certificaciones más exigentes y respetadas del sector, con examen 100% práctico de 24 horas más informe. Referencia obligada para roles de pentester profesional.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Metodología de pentesting",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "information gathering",
+                        "planificación de ataque",
+                        "scoping"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Explotación de vulnerabilidades",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "buffer overflows",
+                        "explotación web",
+                        "explotación de servicios"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Active Directory Attacks",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "ataques a AD",
+                        "movimiento lateral",
+                        "escalada de dominio"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Post-explotación y evasión",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "escalada de privilegios",
+                        "pivoting",
+                        "evasión de antivirus"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Reporting técnico",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "documentación de hallazgos",
+                        "informe profesional de pentest"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "OSCP Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.offsec.com/courses/pen-200/"
+                },
+                {
+                    "nombre": "PEN-200: Penetration Testing with Kali Linux",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.offsec.com/courses/pen-200/"
+                },
+                {
+                    "nombre": "OffSec Proving Grounds",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.offsec.com/labs/individual/"
+                }
+            ]
+        },
+        {
+            "id": "isc2-cissp",
+            "nombre": "Certified Information Systems Security Professional (CISSP)",
+            "proveedor": "ISC2",
+            "nivel": "Profesional",
+            "area": "Ciberseguridad",
+            "precio_usd": 749,
+            "duracion_examen_minutos": 240,
+            "requisitos_previos": [
+                "5 años de experiencia laboral remunerada en al menos 2 de los 8 dominios del CBK",
+                "Alternativa: título universitario relevante puede sustituir 1 año de experiencia"
+            ],
+            "descripcion_corta": "Certificación de referencia mundial para roles de liderazgo y arquitectura en seguridad de la información. Muy orientada a gestión, gobernanza y visión estratégica más que a aspectos técnicos operativos.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Seguridad y gestión de riesgos",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "gobernanza",
+                        "cumplimiento normativo",
+                        "gestión de riesgos"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad de activos y arquitectura",
+                    "peso_porcentaje": 21,
+                    "temas_clave": [
+                        "clasificación de datos",
+                        "arquitectura segura",
+                        "criptografía"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad de redes y comunicaciones",
+                    "peso_porcentaje": 14,
+                    "temas_clave": [
+                        "diseño seguro de redes",
+                        "protocolos de comunicación"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de identidad y acceso",
+                    "peso_porcentaje": 13,
+                    "temas_clave": [
+                        "IAM",
+                        "autenticación",
+                        "control de acceso"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Evaluación y pruebas de seguridad",
+                    "peso_porcentaje": 12,
+                    "temas_clave": [
+                        "auditorías",
+                        "pruebas de seguridad",
+                        "métricas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Operaciones de seguridad y desarrollo seguro",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "respuesta a incidentes",
+                        "continuidad de negocio",
+                        "SDLC seguro"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CISSP Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.isc2.org/certifications/cissp"
+                },
+                {
+                    "nombre": "CISSP Official Training",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.isc2.org/training/self-study-resources"
+                },
+                {
+                    "nombre": "ISC2 Official Practice Tests",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.isc2.org/training"
+                }
+            ]
+        },
+        {
+            "id": "giac-gsec",
+            "nombre": "GIAC Security Essentials (GSEC)",
+            "proveedor": "GIAC (SANS Institute)",
+            "nivel": "Asociado",
+            "area": "Ciberseguridad",
+            "precio_usd": 979,
+            "duracion_examen_minutos": 300,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos previos de TCP/IP y sistemas operativos"
+            ],
+            "descripcion_corta": "Certificación que demuestra dominio práctico más allá de terminología básica, cubriendo defensa técnica avanzada. Muy valorada en el sector gubernamental y de defensa en EE.UU.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de redes y seguridad",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "TCP/IP",
+                        "criptografía aplicada",
+                        "arquitectura de red segura"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Defensa activa y hardening",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "hardening de Windows/Linux",
+                        "defensa en profundidad",
+                        "gestión de parches"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Detección y respuesta a incidentes",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "logging",
+                        "detección de intrusos",
+                        "manejo de incidentes"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de riesgos y cumplimiento",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "políticas de seguridad",
+                        "gestión de vulnerabilidades",
+                        "autenticación"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "GSEC Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.giac.org/certifications/security-essentials-gsec/"
+                },
+                {
+                    "nombre": "SANS SEC401: Security Essentials",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.sans.org/cyber-security-courses/security-essentials-network-defense/"
+                },
+                {
+                    "nombre": "SANS NetWars",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.sans.org/cyber-ranges/netwars/"
+                }
+            ]
+        },
+        {
+            "id": "microsoft-sc-200",
+            "nombre": "SC-200: Microsoft Security Operations Analyst",
+            "proveedor": "Microsoft",
+            "nivel": "Asociado",
+            "area": "Ciberseguridad",
+            "precio_usd": 165,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos de Microsoft 365, Azure y conceptos de operaciones de seguridad"
+            ],
+            "descripcion_corta": "Certifica la capacidad de investigar, responder y cazar amenazas usando Microsoft Sentinel, Defender y Microsoft 365. Muy demandada para roles de analista SOC en entornos Microsoft.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Mitigación de amenazas con Microsoft Defender XDR",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "Defender for Endpoint",
+                        "Defender for Identity",
+                        "Defender for Office 365"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Mitigación de amenazas con Defender for Cloud",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Defender for Cloud",
+                        "Cloud Security Posture Management"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Mitigación de amenazas con Microsoft Sentinel",
+                    "peso_porcentaje": 45,
+                    "temas_clave": [
+                        "KQL",
+                        "analytics rules",
+                        "playbooks",
+                        "threat hunting"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Configuración de entornos Sentinel",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "conectores de datos",
+                        "workspaces",
+                        "workbooks"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "SC-200 Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/"
+                },
+                {
+                    "nombre": "Microsoft Learn - SC-200 Learning Path",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learn.microsoft.com/en-us/training/courses/sc-200t00"
+                },
+                {
+                    "nombre": "Microsoft Learn Sandbox - Sentinel",
+                    "tipo": "Laboratorio",
+                    "url": "https://learn.microsoft.com/en-us/training/support/faq"
+                }
+            ]
+        },
+        {
+            "id": "cisco-cyberops-associate",
+            "nombre": "Cisco Certified CyberOps Associate",
+            "proveedor": "Cisco",
+            "nivel": "Asociado",
+            "area": "Ciberseguridad",
+            "precio_usd": 300,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos básicos de redes y del modelo TCP/IP"
+            ],
+            "descripcion_corta": "Certificación orientada a formar analistas de nivel 1 en un SOC, cubriendo monitorización y respuesta a incidentes de seguridad. Buena puerta de entrada al mundo Blue Team dentro del ecosistema Cisco.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos de seguridad",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "modelo CIA",
+                        "gestión de riesgos",
+                        "criptografía básica"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Monitorización de seguridad",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "captura de paquetes",
+                        "NetFlow",
+                        "análisis de logs"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Análisis basado en host",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "sistemas operativos",
+                        "malware",
+                        "endpoints"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Análisis de intrusiones en red",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "IDS/IPS",
+                        "análisis de tráfico malicioso",
+                        "reglas de detección"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Políticas y procedimientos de seguridad",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "manejo de incidentes",
+                        "NIST",
+                        "playbooks de SOC"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Cisco CyberOps Associate Exam Topics",
+                    "tipo": "Documentación",
+                    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/associate/cyberops-associate/index.html"
+                },
+                {
+                    "nombre": "Cisco Networking Academy - CyberOps Associate Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.netacad.com/courses/cyberops-associate"
+                },
+                {
+                    "nombre": "Cisco Modeling Labs / Packet Tracer",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.netacad.com/courses/packet-tracer"
+                }
+            ]
+        },
+        {
+            "id": "lpi-linux-essentials",
+            "nombre": "Linux Essentials (LPI)",
+            "proveedor": "Linux Professional Institute (LPI)",
+            "nivel": "Principiante",
+            "area": "Sistemas",
+            "precio_usd": 120,
+            "duracion_examen_minutos": 60,
+            "requisitos_previos": [
+                "Ninguno"
+            ],
+            "descripcion_corta": "Certificación de entrada que valida conceptos básicos de Linux, línea de comandos y open source. Ideal como primer contacto con sistemas Linux antes de certificaciones más técnicas.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "La comunidad Linux y una carrera profesional en Open Source",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "distribuciones Linux",
+                        "open source",
+                        "licencias de software libre"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Encontrar el camino en un sistema Linux",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "línea de comandos básica",
+                        "navegación de directorios",
+                        "obtención de ayuda"
+                    ]
+                },
+                {
+                    "titulo_modulo": "El poder de la línea de comandos",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "redirección",
+                        "pipes",
+                        "búsqueda de archivos",
+                        "scripts básicos"
+                    ]
+                },
+                {
+                    "titulo_modulo": "El sistema operativo Linux",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "hardware básico",
+                        "sistemas de archivos",
+                        "seguridad básica y permisos"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Linux Essentials Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.lpi.org/our-certifications/linux-essentials-overview"
+                },
+                {
+                    "nombre": "LPI Learning Materials - Linux Essentials",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learning.lpi.org/en/learning-materials/010-160/"
+                },
+                {
+                    "nombre": "LPI Learning Materials Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://learning.lpi.org/en/"
+                }
+            ]
+        },
+        {
+            "id": "lpic-1-101-102",
+            "nombre": "LPIC-1: Linux Administrator (Exámenes 101 y 102)",
+            "proveedor": "Linux Professional Institute (LPI)",
+            "nivel": "Asociado",
+            "area": "Sistemas",
+            "precio_usd": 400,
+            "duracion_examen_minutos": 180,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: Linux Essentials o experiencia básica previa en Linux"
+            ],
+            "descripcion_corta": "Certificación neutral de proveedor que valida competencias esenciales de administración de sistemas Linux, dividida en dos exámenes (101 y 102). Base habitual antes de certificaciones específicas de distribución.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitectura del sistema (101)",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "proceso de arranque",
+                        "runlevels",
+                        "hardware básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Instalación y gestión de paquetes (101)",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "particionado",
+                        "gestores de paquetes (apt/rpm)",
+                        "bibliotecas compartidas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Comandos GNU y Unix (101)",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "procesamiento de texto",
+                        "gestión de procesos",
+                        "expresiones regulares"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Administración esencial del sistema (102)",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "gestión de usuarios",
+                        "localización",
+                        "documentación del sistema"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Redes y seguridad (102)",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "configuración de red básica",
+                        "SSH",
+                        "tareas de seguridad básicas"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "LPIC-1 Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.lpi.org/our-certifications/lpic-1-overview"
+                },
+                {
+                    "nombre": "LPI Learning Materials - LPIC-1",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learning.lpi.org/en/learning-materials/101-500/"
+                },
+                {
+                    "nombre": "LPI Learning Materials Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://learning.lpi.org/en/"
+                }
+            ]
+        },
+        {
+            "id": "lpic-2-linux-engineer",
+            "nombre": "LPIC-2: Linux Engineer",
+            "proveedor": "Linux Professional Institute (LPI)",
+            "nivel": "Profesional",
+            "area": "Sistemas",
+            "precio_usd": 400,
+            "duracion_examen_minutos": 180,
+            "requisitos_previos": [
+                "LPIC-1 activo y vigente"
+            ],
+            "descripcion_corta": "Certificación de nivel avanzado que valida competencias para administrar redes pequeñas y medianas basadas en Linux. Cubre servicios de red, virtualización y seguridad avanzada.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitectura de capacidad del servidor",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "monitorización de recursos",
+                        "planificación de capacidad"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Kernel de Linux",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "compilación del kernel",
+                        "módulos",
+                        "arranque"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de sistemas y almacenamiento",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "RAID",
+                        "iSCSI",
+                        "gestión de logs",
+                        "virtualización básica"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Configuración de red avanzada",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "firewalls",
+                        "VPNs",
+                        "enrutamiento avanzado"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Servicios de sistema",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "DNS",
+                        "servidores web (Apache/Nginx)",
+                        "compartición de archivos (Samba/NFS)"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "cifrado de host",
+                        "seguridad de red",
+                        "autenticación centralizada"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "LPIC-2 Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.lpi.org/our-certifications/lpic-2-overview"
+                },
+                {
+                    "nombre": "LPI Learning Materials - LPIC-2",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learning.lpi.org/en/learning-materials/201-450/"
+                },
+                {
+                    "nombre": "LPI Learning Materials Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://learning.lpi.org/en/"
+                }
+            ]
+        },
+        {
+            "id": "rhcsa-ex200",
+            "nombre": "Red Hat Certified System Administrator (RHCSA)",
+            "proveedor": "Red Hat",
+            "nivel": "Asociado",
+            "area": "Sistemas",
+            "precio_usd": 500,
+            "duracion_examen_minutos": 150,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: RH124 y RH134 o experiencia equivalente en Linux"
+            ],
+            "descripcion_corta": "Examen 100% práctico que certifica competencias reales de administración de sistemas Red Hat Enterprise Linux. Muy valorado por su carácter hands-on frente a exámenes tipo test.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Gestión del sistema",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "systemd",
+                        "gestión de procesos",
+                        "programación de tareas (cron/at)"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Almacenamiento y sistemas de archivos",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "LVM",
+                        "particionado",
+                        "montaje de sistemas de archivos",
+                        "swap"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de usuarios y seguridad",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "SELinux",
+                        "firewalld",
+                        "permisos",
+                        "sudo"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Contenedores y redes básicas",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Podman",
+                        "configuración de red",
+                        "NetworkManager"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de paquetes y despliegue",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "dnf/yum",
+                        "repositorios",
+                        "Kickstart básico"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "RHCSA Exam (EX200) Official Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.redhat.com/en/services/certification/rhcsa"
+                },
+                {
+                    "nombre": "Red Hat System Administration I & II (RH124/RH134)",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.redhat.com/en/services/training/rh124-red-hat-system-administration-i"
+                },
+                {
+                    "nombre": "Red Hat Learning Subscription Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.redhat.com/en/services/training/learning-subscription"
+                }
+            ]
+        },
+        {
+            "id": "rhce-ex294",
+            "nombre": "Red Hat Certified Engineer (RHCE)",
+            "proveedor": "Red Hat",
+            "nivel": "Profesional",
+            "area": "Sistemas",
+            "precio_usd": 500,
+            "duracion_examen_minutos": 150,
+            "requisitos_previos": [
+                "RHCSA (EX200) activo",
+                "Recomendado: RH294 o experiencia equivalente con Ansible"
+            ],
+            "descripcion_corta": "Examen práctico avanzado que certifica la capacidad de automatizar tareas de administración de sistemas con Ansible. Es la evolución natural tras el RHCSA en la ruta profesional Red Hat.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de Ansible",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "inventarios",
+                        "configuración de Ansible",
+                        "módulos ad-hoc"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Creación de playbooks",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "tasks",
+                        "handlers",
+                        "variables y facts",
+                        "templates Jinja2"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización de tareas de sistema",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "gestión de usuarios",
+                        "almacenamiento",
+                        "servicios de red vía Ansible"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Roles y organización avanzada",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "roles reutilizables",
+                        "Ansible Vault",
+                        "manejo de errores"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "RHCE Exam (EX294) Official Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.redhat.com/en/services/certification/rhce"
+                },
+                {
+                    "nombre": "Red Hat Automation with Ansible (RH294)",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.redhat.com/en/services/training/rh294-red-hat-automation-ansible-i"
+                },
+                {
+                    "nombre": "Red Hat Learning Subscription Labs - Ansible",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.redhat.com/en/services/training/learning-subscription"
+                }
+            ]
+        },
+        {
+            "id": "comptia-linux-plus-xk0-005",
+            "nombre": "CompTIA Linux+ (XK0-005)",
+            "proveedor": "CompTIA",
+            "nivel": "Asociado",
+            "area": "Sistemas",
+            "precio_usd": 246,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 12 meses de experiencia práctica administrando Linux"
+            ],
+            "descripcion_corta": "Certificación neutral de proveedor que valida habilidades prácticas de administración de sistemas Linux en entornos híbridos. Cubre scripting, seguridad y automatización básica.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos del sistema",
+                    "peso_porcentaje": 22,
+                    "temas_clave": [
+                        "arranque del sistema",
+                        "gestión de procesos",
+                        "componentes del kernel"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Usuarios, grupos y permisos",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "gestión de usuarios",
+                        "permisos avanzados",
+                        "ACLs"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Aplicaciones y servicios",
+                    "peso_porcentaje": 22,
+                    "temas_clave": [
+                        "gestión de paquetes",
+                        "servicios systemd",
+                        "servidores comunes"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización y scripting",
+                    "peso_porcentaje": 19,
+                    "temas_clave": [
+                        "Bash scripting",
+                        "control de versiones básico",
+                        "programación de tareas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad",
+                    "peso_porcentaje": 12,
+                    "temas_clave": [
+                        "firewalls",
+                        "SELinux/AppArmor",
+                        "cifrado básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Solución de problemas",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "diagnóstico de red",
+                        "diagnóstico de almacenamiento",
+                        "diagnóstico de rendimiento"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CompTIA Linux+ Certification Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.comptia.org/certifications/linux"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Learn for Linux+",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.comptia.org/training/certmaster-learn/linux"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Labs for Linux+",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.comptia.org/training/certmaster-labs/linux"
+                }
+            ]
+        },
+        {
+            "id": "comptia-server-plus-sk0-005",
+            "nombre": "CompTIA Server+ (SK0-005)",
+            "proveedor": "CompTIA",
+            "nivel": "Asociado",
+            "area": "Sistemas",
+            "precio_usd": 358,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: CompTIA A+ y 18-24 meses de experiencia en soporte/administración de servidores"
+            ],
+            "descripcion_corta": "Certificación neutral de proveedor centrada en hardware y administración de servidores, independientemente del sistema operativo. Cubre desde el montaje físico hasta la virtualización y el troubleshooting.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitectura de servidores",
+                    "peso_porcentaje": 18,
+                    "temas_clave": [
+                        "componentes de hardware",
+                        "montaje en rack",
+                        "factores de forma"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Administración de servidores",
+                    "peso_porcentaje": 27,
+                    "temas_clave": [
+                        "instalación de OS",
+                        "gestión de almacenamiento",
+                        "actualizaciones de firmware"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad",
+                    "peso_porcentaje": 19,
+                    "temas_clave": [
+                        "control de acceso físico",
+                        "hardening de servidores",
+                        "gestión de parches"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Virtualización y cloud",
+                    "peso_porcentaje": 12,
+                    "temas_clave": [
+                        "hipervisores",
+                        "máquinas virtuales",
+                        "conceptos de cloud"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Solución de problemas",
+                    "peso_porcentaje": 24,
+                    "temas_clave": [
+                        "diagnóstico de hardware",
+                        "diagnóstico de red",
+                        "recuperación ante desastres"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CompTIA Server+ Certification Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.comptia.org/certifications/server"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Learn for Server+",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.comptia.org/training/certmaster-learn/server"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Labs for Server+",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.comptia.org/training/certmaster-labs/server"
+                }
+            ]
+        },
+        {
+            "id": "microsoft-az-800",
+            "nombre": "Microsoft Certified: Windows Server Hybrid Administrator Associate (AZ-800)",
+            "proveedor": "Microsoft",
+            "nivel": "Asociado",
+            "area": "Sistemas",
+            "precio_usd": 165,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: experiencia administrando Windows Server y conocimientos básicos de Azure"
+            ],
+            "descripcion_corta": "Certifica competencias en la administración de infraestructuras Windows Server híbridas, integrando entornos on-premises con Azure. Requiere aprobar también el examen AZ-801 para obtener la certificación completa.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Migración e integración de cargas de trabajo",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "migración de servidores",
+                        "Windows Admin Center",
+                        "integración híbrida"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de identidades híbridas",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "Active Directory Domain Services",
+                        "Azure AD Connect",
+                        "sincronización de identidades"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de infraestructura de red híbrida",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "DNS",
+                        "DHCP",
+                        "VPN",
+                        "enrutamiento híbrido"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión del almacenamiento y cómputo híbrido",
+                    "peso_porcentaje": 35,
+                    "temas_clave": [
+                        "Storage Spaces",
+                        "clústeres de failover",
+                        "máquinas virtuales híbridas"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "AZ-800 Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/"
+                },
+                {
+                    "nombre": "Microsoft Learn - AZ-800 Learning Path",
+                    "tipo": "Curso Oficial",
+                    "url": "https://learn.microsoft.com/en-us/training/courses/az-800t00"
+                },
+                {
+                    "nombre": "Microsoft Learn Sandbox - AZ-800",
+                    "tipo": "Laboratorio",
+                    "url": "https://learn.microsoft.com/en-us/training/support/faq"
+                }
+            ]
+        },
+        {
+            "id": "vmware-vcp-dcv",
+            "nombre": "VMware Certified Professional - Data Center Virtualization (VCP-DCV)",
+            "proveedor": "Broadcom (VMware)",
+            "nivel": "Profesional",
+            "area": "Sistemas",
+            "precio_usd": 250,
+            "duracion_examen_minutos": 130,
+            "requisitos_previos": [
+                "Curso oficial de capacitación VMware requerido",
+                "Recomendado: 6 meses de experiencia práctica con vSphere"
+            ],
+            "descripcion_corta": "Certificación de referencia en virtualización de centros de datos con vSphere y ESXi. Muy demandada en empresas con infraestructuras on-premises virtualizadas a gran escala.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitecturas y tecnologías de vSphere",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "ESXi",
+                        "vCenter Server",
+                        "componentes de vSphere"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Redes y almacenamiento virtual",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "vSwitches",
+                        "datastores",
+                        "VMFS",
+                        "vSAN básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión del ciclo de vida de VMs",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "plantillas",
+                        "clonación",
+                        "snapshots"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Alta disponibilidad y balanceo",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "vSphere HA",
+                        "DRS",
+                        "vMotion"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad y solución de problemas",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "hardening de vSphere",
+                        "permisos y roles",
+                        "troubleshooting básico"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "VCP-DCV Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.broadcom.com/support/vmware-certification/vcp-dcv"
+                },
+                {
+                    "nombre": "VMware vSphere: Install, Configure, Manage",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.broadcom.com/support/education/vmware"
+                },
+                {
+                    "nombre": "VMware Hands-on Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.vmware.com/try-vmware/hands-on-labs.html"
+                }
+            ]
+        },
+        {
+            "id": "suse-scale",
+            "nombre": "SUSE Certified Administrator in Enterprise Linux",
+            "proveedor": "SUSE",
+            "nivel": "Asociado",
+            "area": "Sistemas",
+            "precio_usd": 199,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos básicos de Linux o LPIC-1"
+            ],
+            "descripcion_corta": "Certifica competencias de administración sobre SUSE Linux Enterprise Server (SLES), una distribución muy usada en entornos corporativos europeos. Buena opción complementaria en empresas con infraestructura SUSE.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Instalación y configuración de SLES",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "instalación de SLES",
+                        "YaST",
+                        "gestión de particiones"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión de paquetes y actualizaciones",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "zypper",
+                        "repositorios",
+                        "SUSE Manager básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Administración del sistema",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "systemd",
+                        "gestión de usuarios",
+                        "programación de tareas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Redes y almacenamiento",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "configuración de red",
+                        "LVM",
+                        "Btrfs y snapshots"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad básica",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "firewall",
+                        "AppArmor",
+                        "permisos de archivos"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "SUSE Certified Administrator Exam Page",
+                    "tipo": "Documentación",
+                    "url": "https://training.suse.com/certification/"
+                },
+                {
+                    "nombre": "SUSE Linux Enterprise Server Administration Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://training.suse.com/"
+                },
+                {
+                    "nombre": "SUSE Training Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://training.suse.com/"
+                }
+            ]
+        },
+        {
+            "id": "comptia-network-plus-n10-008",
+            "nombre": "CompTIA Network+ (N10-008)",
+            "proveedor": "CompTIA",
+            "nivel": "Asociado",
+            "area": "Redes",
+            "precio_usd": 358,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: CompTIA A+ y 9-12 meses de experiencia en soporte de redes"
+            ],
+            "descripcion_corta": "Certificación neutral de proveedor que valida conocimientos fundamentales de redes, independientemente del fabricante. Base habitual antes de certificaciones específicas como CCNA.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos de redes",
+                    "peso_porcentaje": 23,
+                    "temas_clave": [
+                        "modelo OSI",
+                        "topologías",
+                        "protocolos comunes"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Implementaciones de red",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "direccionamiento IP",
+                        "enrutamiento básico",
+                        "switching"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Operaciones de red",
+                    "peso_porcentaje": 19,
+                    "temas_clave": [
+                        "monitorización de red",
+                        "documentación",
+                        "gestión de configuraciones"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad de red",
+                    "peso_porcentaje": 19,
+                    "temas_clave": [
+                        "firewalls",
+                        "VPN básica",
+                        "amenazas comunes"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Solución de problemas de red",
+                    "peso_porcentaje": 19,
+                    "temas_clave": [
+                        "metodología de troubleshooting",
+                        "herramientas de diagnóstico",
+                        "problemas de conectividad"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CompTIA Network+ Certification Exam Objectives",
+                    "tipo": "Documentación",
+                    "url": "https://www.comptia.org/certifications/network"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Learn for Network+",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.comptia.org/training/certmaster-learn/network"
+                },
+                {
+                    "nombre": "CompTIA CertMaster Labs for Network+",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.comptia.org/training/certmaster-labs/network"
+                }
+            ]
+        },
+        {
+            "id": "ccna-200-301",
+            "nombre": "Cisco Certified Network Associate (CCNA)",
+            "proveedor": "Cisco",
+            "nivel": "Asociado",
+            "area": "Redes",
+            "precio_usd": 300,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 1 año de experiencia con redes Cisco"
+            ],
+            "descripcion_corta": "Certificación de referencia mundial en redes que cubre desde fundamentos hasta automatización y seguridad. Base habitual para carreras en networking y telecomunicaciones.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de redes",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "Modelo OSI",
+                        "TCP/IP",
+                        "cableado",
+                        "topologías"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Acceso a la red",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "VLANs",
+                        "trunking",
+                        "spanning tree",
+                        "EtherChannel"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Conectividad IP",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "OSPF",
+                        "enrutamiento estático",
+                        "tablas de rutas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Servicios IP",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "NAT",
+                        "DHCP",
+                        "NTP",
+                        "QoS básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Fundamentos de seguridad",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "ACLs",
+                        "port security",
+                        "VPN básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización y programabilidad",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "APIs REST",
+                        "SDN",
+                        "Ansible básico"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "Cisco CCNA 200-301 Exam Topics",
+                    "tipo": "Documentación",
+                    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+                },
+                {
+                    "nombre": "Cisco Networking Academy - CCNA Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.netacad.com/courses/networking/ccna-introduction-networks"
+                },
+                {
+                    "nombre": "Cisco Packet Tracer",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.netacad.com/courses/packet-tracer"
+                }
+            ]
+        },
+        {
+            "id": "ccnp-enterprise-encor-350-401",
+            "nombre": "Cisco Certified Network Professional Enterprise (CCNP Enterprise - ENCOR 350-401)",
+            "proveedor": "Cisco",
+            "nivel": "Profesional",
+            "area": "Redes",
+            "precio_usd": 400,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 3-5 años de experiencia implementando soluciones de red empresariales"
+            ],
+            "descripcion_corta": "Certificación profesional que valida competencias avanzadas en infraestructuras de red empresariales, incluyendo automatización y seguridad. El examen ENCOR también es el core exam para varias certificaciones CCIE.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitectura",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "diseño de campus",
+                        "WAN",
+                        "diseño inalámbrico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Virtualización",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "redes virtuales",
+                        "VRF-lite",
+                        "tecnologías de virtualización de dispositivos"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Infraestructura",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "enrutamiento avanzado (OSPF, BGP)",
+                        "switching avanzado",
+                        "redes inalámbricas"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Fundamentos de asistencia de red y seguridad",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "ACLs avanzadas",
+                        "seguridad de dispositivos",
+                        "gestión de acceso"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "APIs de Cisco",
+                        "SD-Access",
+                        "SD-WAN",
+                        "programabilidad de red"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "CCNP Enterprise ENCOR 350-401 Exam Topics",
+                    "tipo": "Documentación",
+                    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+                },
+                {
+                    "nombre": "Implementing and Operating Cisco Enterprise Network Core Technologies (ENCOR)",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/encor.html"
+                },
+                {
+                    "nombre": "Cisco Modeling Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://developer.cisco.com/modeling-labs/"
+                }
+            ]
+        },
+        {
+            "id": "juniper-jncia-junos",
+            "nombre": "Juniper Networks Certified Associate - Junos (JNCIA-Junos)",
+            "proveedor": "Juniper Networks",
+            "nivel": "Asociado",
+            "area": "Redes",
+            "precio_usd": 200,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno"
+            ],
+            "descripcion_corta": "Certificación de entrada al ecosistema Juniper que valida conocimientos fundamentales del sistema operativo Junos. Punto de partida de la ruta de certificaciones Juniper (JNCIA, JNCIS, JNCIP, JNCIE).",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de Junos OS",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "arquitectura de Junos",
+                        "interfaz de línea de comandos",
+                        "planos de control y reenvío"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Interfaces de usuario",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "CLI",
+                        "J-Web",
+                        "configuración candidata vs activa"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Configuración básica",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "interfaces",
+                        "usuarios y autenticación",
+                        "NTP y syslog"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Enrutamiento",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "tablas de enrutamiento",
+                        "protocolos de enrutamiento estático y dinámico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Políticas y firewalls",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "políticas de enrutamiento",
+                        "firewall filters",
+                        "clases de servicio básicas"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "JNCIA-Junos Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.juniper.net/us/en/training/certification/tracks/associate/jncia-junos.html"
+                },
+                {
+                    "nombre": "Introduction to Junos (IJOS) Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.juniper.net/us/en/training/"
+                },
+                {
+                    "nombre": "Juniper vLabs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.juniper.net/us/en/training/vlabs.html"
+                }
+            ]
+        },
+        {
+            "id": "fortinet-fcp-network-security",
+            "nombre": "Fortinet Certified Professional (FCP) - Network Security",
+            "proveedor": "Fortinet",
+            "nivel": "Profesional",
+            "area": "Redes",
+            "precio_usd": 400,
+            "duracion_examen_minutos": 120,
+            "requisitos_previos": [
+                "Recomendado: NSE 1-3 y FCP Network Security Associate previos"
+            ],
+            "descripcion_corta": "Certifica competencias avanzadas en el despliegue y gestión de soluciones de seguridad de red FortiGate. Forma parte del programa NSE (Network Security Expert) de Fortinet.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Arquitectura de seguridad FortiGate",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "FortiOS",
+                        "modos de operación",
+                        "componentes de la plataforma"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Políticas de firewall avanzadas",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "políticas de seguridad",
+                        "NAT avanzado",
+                        "perfiles de seguridad"
+                    ]
+                },
+                {
+                    "titulo_modulo": "VPN y conectividad segura",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "IPsec VPN",
+                        "SSL VPN",
+                        "SD-WAN"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Alta disponibilidad y diagnóstico",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "FortiGate HA cluster",
+                        "logging y reporting",
+                        "troubleshooting"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Autenticación y gestión centralizada",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "FortiAuthenticator",
+                        "FortiManager",
+                        "gestión de usuarios"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "FCP Network Security Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.fortinet.com/training-certification/certifications/fcp-network-security"
+                },
+                {
+                    "nombre": "FortiGate Security & Infrastructure Training",
+                    "tipo": "Curso Oficial",
+                    "url": "https://training.fortinet.com/"
+                },
+                {
+                    "nombre": "Fortinet NSE Training Institute Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://training.fortinet.com/"
+                }
+            ]
+        },
+        {
+            "id": "paloalto-pcnsa",
+            "nombre": "Palo Alto Networks Certified Network Security Administrator (PCNSA)",
+            "proveedor": "Palo Alto Networks",
+            "nivel": "Asociado",
+            "area": "Redes",
+            "precio_usd": 175,
+            "duracion_examen_minutos": 80,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: curso oficial EDU-210 o experiencia equivalente"
+            ],
+            "descripcion_corta": "Certifica competencias fundamentales en la configuración y gestión de firewalls de nueva generación de Palo Alto Networks. Certificación de entrada muy demandada en entornos corporativos de seguridad perimetral.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de la plataforma",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "arquitectura de PAN-OS",
+                        "App-ID",
+                        "User-ID"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Políticas de seguridad",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "security policies",
+                        "NAT policies",
+                        "zonas de seguridad"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Perfiles de seguridad",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "antivirus",
+                        "anti-spyware",
+                        "filtrado de URLs"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Gestión y monitorización",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "logging",
+                        "reportes",
+                        "Panorama básico"
+                    ]
+                },
+                {
+                    "titulo_modulo": "VPN y acceso remoto",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "GlobalProtect",
+                        "site-to-site VPN"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "PCNSA Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.paloaltonetworks.com/services/education/pcnsa"
+                },
+                {
+                    "nombre": "Firewall Essentials: Configuration and Management (EDU-210)",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.paloaltonetworks.com/services/education"
+                },
+                {
+                    "nombre": "Palo Alto Networks Beacon Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.paloaltonetworks.com/services/education/digital-learning"
+                }
+            ]
+        },
+        {
+            "id": "arista-alena",
+            "nombre": "Arista Linux Essentials and Network Associate (ALENA)",
+            "proveedor": "Arista Networks",
+            "nivel": "Asociado",
+            "area": "Redes",
+            "precio_usd": 165,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos básicos de Linux y redes"
+            ],
+            "descripcion_corta": "Certificación de entrada al ecosistema Arista que combina fundamentos de Linux con conceptos de EOS (Extensible Operating System). Relevante para entornos de centros de datos de alto rendimiento.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de Linux",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "línea de comandos Linux",
+                        "gestión de procesos",
+                        "sistema de archivos"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Arquitectura de Arista EOS",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "EOS",
+                        "arquitectura de software",
+                        "CLI de Arista"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Fundamentos de switching",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "VLANs",
+                        "spanning tree",
+                        "link aggregation"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Fundamentos de enrutamiento y gestión",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "enrutamiento estático básico",
+                        "gestión de configuración",
+                        "CloudVision básico"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "ALENA Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.arista.com/en/support/training/certifications"
+                },
+                {
+                    "nombre": "Arista Certified Engineer Training",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.arista.com/en/support/training"
+                },
+                {
+                    "nombre": "Arista EOS Central Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://eos.arista.com/"
+                }
+            ]
+        },
+        {
+            "id": "wireshark-wcna",
+            "nombre": "Wireshark Certified Network Analyst (WCNA)",
+            "proveedor": "Chappell University",
+            "nivel": "Profesional",
+            "area": "Redes",
+            "precio_usd": 295,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: conocimientos previos de protocolos TCP/IP"
+            ],
+            "descripcion_corta": "Certificación especializada en análisis de tráfico de red mediante Wireshark, muy valorada para diagnóstico avanzado y forense de red. Complementa perfiles de administración de redes y ciberseguridad.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Fundamentos de captura de tráfico",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "interfaces de captura",
+                        "modos promiscuo/monitor",
+                        "filtros de captura"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Análisis de protocolos TCP/IP",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "análisis de TCP",
+                        "análisis de UDP",
+                        "análisis de DNS/HTTP"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Filtros de visualización avanzados",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "sintaxis de filtros",
+                        "colorización",
+                        "seguimiento de flujos (follow stream)"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Diagnóstico de problemas de red",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "latencia y retransmisiones",
+                        "problemas de rendimiento",
+                        "análisis de errores"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad y detección de anomalías",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "detección de tráfico malicioso",
+                        "análisis forense básico de red"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "WCNA Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.chappellu.com/wcna-certification.html"
+                },
+                {
+                    "nombre": "Chappell University Wireshark Training",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.chappellu.com/"
+                },
+                {
+                    "nombre": "Wireshark Sample Captures",
+                    "tipo": "Laboratorio",
+                    "url": "https://wiki.wireshark.org/SampleCaptures"
+                }
+            ]
+        },
+        {
+            "id": "f5-big-ip-administrator",
+            "nombre": "F5 Certified BIG-IP Administrator",
+            "proveedor": "F5, Inc.",
+            "nivel": "Profesional",
+            "area": "Redes",
+            "precio_usd": 180,
+            "duracion_examen_minutos": 90,
+            "requisitos_previos": [
+                "F5 Certified BIG-IP Administrator requiere aprobar los exámenes 101 y 201",
+                "Recomendado: experiencia previa con balanceo de carga y redes de aplicación"
+            ],
+            "descripcion_corta": "Certifica competencias en la administración de dispositivos BIG-IP de F5, enfocados en balanceo de carga y entrega de aplicaciones (ADC). Muy relevante en infraestructuras empresariales de alta disponibilidad.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Conceptos de aplicación y entrega",
+                    "peso_porcentaje": 20,
+                    "temas_clave": [
+                        "modelo OSI aplicado",
+                        "arquitectura de aplicaciones",
+                        "conceptos de ADC"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Arquitectura de BIG-IP",
+                    "peso_porcentaje": 25,
+                    "temas_clave": [
+                        "objetos locales de tráfico",
+                        "perfiles",
+                        "virtual servers"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Balanceo de carga (LTM)",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "métodos de balanceo",
+                        "monitores de salud",
+                        "persistencia"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Administración del sistema",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "gestión de usuarios",
+                        "alta disponibilidad",
+                        "actualizaciones de software"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Solución de problemas",
+                    "peso_porcentaje": 10,
+                    "temas_clave": [
+                        "diagnóstico de tráfico",
+                        "logs de BIG-IP",
+                        "herramientas de troubleshooting"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "F5 Certified BIG-IP Administrator Certification Page",
+                    "tipo": "Documentación",
+                    "url": "https://www.f5.com/education/certification"
+                },
+                {
+                    "nombre": "Administering BIG-IP (F5 Official Course)",
+                    "tipo": "Curso Oficial",
+                    "url": "https://www.f5.com/education/course-search"
+                },
+                {
+                    "nombre": "F5 Global Training Services Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://www.f5.com/education"
+                }
+            ]
+        },
+        {
+            "id": "aws-advanced-networking-specialty",
+            "nombre": "AWS Certified Advanced Networking - Specialty",
+            "proveedor": "Amazon Web Services",
+            "nivel": "Profesional",
+            "area": "Redes",
+            "precio_usd": 300,
+            "duracion_examen_minutos": 170,
+            "requisitos_previos": [
+                "Ninguno oficial",
+                "Recomendado: 5 años de experiencia en redes y experiencia previa con AWS"
+            ],
+            "descripcion_corta": "Certificación especializada que valida el diseño e implementación de arquitecturas de red complejas y a gran escala en AWS. Dirigida a ingenieros de red senior que trabajan en entornos híbridos y multi-cuenta.",
+            "temario_modulos": [
+                {
+                    "titulo_modulo": "Diseño de redes de arquitectura AWS",
+                    "peso_porcentaje": 30,
+                    "temas_clave": [
+                        "VPC avanzada",
+                        "Transit Gateway",
+                        "Direct Connect"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Implementación de redes principales de AWS",
+                    "peso_porcentaje": 26,
+                    "temas_clave": [
+                        "peering de VPC",
+                        "balanceo de carga avanzado",
+                        "PrivateLink"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Automatización de redes AWS",
+                    "peso_porcentaje": 12,
+                    "temas_clave": [
+                        "CloudFormation para redes",
+                        "infraestructura como código",
+                        "APIs de red"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Seguridad, gobernanza y cumplimiento",
+                    "peso_porcentaje": 15,
+                    "temas_clave": [
+                        "Network Firewall",
+                        "políticas de seguridad de red",
+                        "control de acceso"
+                    ]
+                },
+                {
+                    "titulo_modulo": "Diseño de conectividad híbrida",
+                    "peso_porcentaje": 17,
+                    "temas_clave": [
+                        "VPN Site-to-Site",
+                        "conectividad multi-región",
+                        "DNS híbrido (Route 53)"
+                    ]
+                }
+            ],
+            "recursos_oficiales": [
+                {
+                    "nombre": "AWS Certified Advanced Networking - Specialty Exam Guide",
+                    "tipo": "Documentación",
+                    "url": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/"
+                },
+                {
+                    "nombre": "AWS Skill Builder - Advanced Networking Course",
+                    "tipo": "Curso Oficial",
+                    "url": "https://skillbuilder.aws/"
+                },
+                {
+                    "nombre": "AWS Networking Labs",
+                    "tipo": "Laboratorio",
+                    "url": "https://aws.amazon.com/training/digital/"
+                }
+            ]
+        }
+    ],
+    "rutas_recomendadas": [
+        {
+          "id_ruta": "ruta-cloud-devops-daw",
+          "titulo_puesto": "Cloud / DevOps Engineer",
+          "perfil_origen": "DAW",
+          "descripcion_corta": "Itinerario pensado para desarrolladores que quieren dar el salto a Cloud y DevOps aprovechando su base de programación. Prioriza servicios cloud orientados a desarrollo, contenedores e Infrastructure as Code frente a la administración pura de infraestructura.",
+          "consejo_itinerario": "Al venir de desarrollo, puedes saltarte fundamentos muy básicos de cloud si ya conoces APIs y despliegues; céntrate en Developer Associate para conectar tu código con servicios gestionados, y luego en contenedores e IaC, que son las herramientas que más usarás en un rol DevOps real.",
+          "pasos_certificaciones": [
+            "aws-clf-c02",
+            "aws-dva-c02",
+            "docker-dca",
+            "cka-kubernetes",
+            "hashicorp-terraform-associate"
+          ]
+        },
+        {
+          "id_ruta": "ruta-cloud-devops-asir-smr",
+          "titulo_puesto": "Cloud / DevOps Engineer",
+          "perfil_origen": "ASIR/SMR",
+          "descripcion_corta": "Ruta orientada a perfiles de sistemas y redes que buscan especializarse en infraestructura cloud y automatización. Aprovecha la base de administración de sistemas para avanzar rápido hacia arquitectura cloud y orquestación.",
+          "consejo_itinerario": "Tu experiencia en Linux y redes es una ventaja enorme: apóyate en ella para llegar antes al nivel de arquitecto cloud, y usa Terraform y Kubernetes como la evolución natural de automatizar infraestructura que antes gestionabas de forma manual.",
+          "pasos_certificaciones": [
+            "aws-clf-c02",
+            "aws-saa-c03",
+            "hashicorp-terraform-associate",
+            "cka-kubernetes",
+            "rhcs-ansible-ex467"
+          ]
+        },
+        {
+          "id_ruta": "ruta-cloud-devops-autodidacta",
+          "titulo_puesto": "Cloud / DevOps Engineer",
+          "perfil_origen": "Autodidacta",
+          "descripcion_corta": "Itinerario completo desde cero para quienes se inician en IT sin formación reglada previa, construyendo una base sólida de cloud antes de especializarse. Progresión gradual pensada para no saltarse conceptos fundamentales.",
+          "consejo_itinerario": "No tengas prisa por llegar a las certificaciones avanzadas: invierte tiempo real en los fundamentos (AZ-900 y CLF-C02) porque ahí se construyen los conceptos que luego usarás constantemente, y solo después avanza hacia arquitectura, contenedores e IaC.",
+          "pasos_certificaciones": [
+            "azure-fundamentals-az900",
+            "aws-clf-c02",
+            "aws-saa-c03",
+            "docker-dca",
+            "hashicorp-terraform-associate"
+          ]
+        },
+        {
+          "id_ruta": "ruta-pentesting-redteam-daw",
+          "titulo_puesto": "Ciberseguridad Pentesting / Red Team",
+          "perfil_origen": "DAW",
+          "descripcion_corta": "Ruta pensada para desarrolladores que quieren especializarse en pentesting aprovechando su conocimiento de lógica de programación y aplicaciones web. Prioriza la explotación de vulnerabilidades web y aplicaciones antes que el pentesting de red pura.",
+          "consejo_itinerario": "Tu ventaja como desarrollador está en entender cómo se construye una aplicación para saber cómo romperla: aprovecha eso en la fase de explotación web del eJPT y CEH, y cuando llegues a OSCP dedica tiempo extra a reforzar redes y Active Directory, que no son tu punto fuerte de partida.",
+          "pasos_certificaciones": [
+            "comptia-security-plus-sy0-701",
+            "ine-ejpt",
+            "eccouncil-ceh",
+            "offsec-oscp"
+          ]
+        },
+        {
+          "id_ruta": "ruta-pentesting-redteam-asir-smr",
+          "titulo_puesto": "Ciberseguridad Pentesting / Red Team",
+          "perfil_origen": "ASIR/SMR",
+          "descripcion_corta": "Itinerario para perfiles de sistemas y redes que buscan especializarse en pentesting de infraestructura y Active Directory. Aprovecha el conocimiento previo de redes y administración para avanzar directamente hacia certificaciones prácticas de intrusión.",
+          "consejo_itinerario": "Tu experiencia con redes y Active Directory es justo el terreno de juego del PNPT y el OSCP: prioriza esas dos por encima de certificaciones más teóricas, y usa el eJPT solo como calentamiento rápido si nunca has tocado herramientas ofensivas.",
+          "pasos_certificaciones": [
+            "comptia-security-plus-sy0-701",
+            "ine-ejpt",
+            "tcm-pnpt",
+            "offsec-oscp"
+          ]
+        },
+        {
+          "id_ruta": "ruta-soc-blueteam-asir-smr",
+          "titulo_puesto": "Ciberseguridad SOC / Blue Team",
+          "perfil_origen": "ASIR/SMR",
+          "descripcion_corta": "Ruta orientada a formar analistas de un Security Operations Center, centrada en monitorización, detección y respuesta a incidentes. Ideal para quienes vienen de administración de sistemas y redes y buscan especializarse en defensa.",
+          "consejo_itinerario": "Empieza por CyberOps Associate para entender el día a día de un SOC de nivel 1, consolida con Security+ los conceptos transversales de seguridad, y avanza hacia SC-200 y CySA+ para dominar herramientas SIEM reales como Sentinel, que es lo que más te van a pedir en entrevistas.",
+          "pasos_certificaciones": [
+            "cisco-cyberops-associate",
+            "comptia-security-plus-sy0-701",
+            "microsoft-sc-200",
+            "comptia-cysa-plus"
+          ]
+        },
+        {
+          "id_ruta": "ruta-sysadmin-linux-smr",
+          "titulo_puesto": "Administrador de Sistemas Linux & Automatización",
+          "perfil_origen": "SMR",
+          "descripcion_corta": "Itinerario progresivo para perfiles de SMR que quieren especializarse en administración Linux desde una base sólida. Avanza de forma gradual desde fundamentos hasta automatización con Ansible.",
+          "consejo_itinerario": "No te saltes Linux Essentials ni LPIC-1 aunque tengas prisa: son la base que sostiene todo lo demás, y cuando llegues a RHCSA notarás que gran parte del contenido ya te resulta familiar, lo que te dejará más margen para centrarte en Ansible al final.",
+          "pasos_certificaciones": [
+            "lpi-linux-essentials",
+            "lpic-1-101-102",
+            "rhcsa-ex200",
+            "comptia-linux-plus-xk0-005",
+            "rhce-ex294"
+          ]
+        },
+        {
+          "id_ruta": "ruta-sysadmin-linux-asir",
+          "titulo_puesto": "Administrador de Sistemas Linux & Automatización",
+          "perfil_origen": "ASIR",
+          "descripcion_corta": "Ruta acelerada para perfiles de ASIR que ya cuentan con fundamentos de sistemas y pueden saltar directamente a certificaciones de nivel administrador. Prioriza RHCSA y la automatización con Ansible como objetivo final.",
+          "consejo_itinerario": "Con tu formación de ASIR probablemente puedas saltarte Linux Essentials y LPIC-1 sin problema; ve directo a RHCSA para validar tu nivel real, y no te quedes solo en la administración manual, el verdadero salto de valor está en llegar hasta RHCE y automatizar con Ansible.",
+          "pasos_certificaciones": [
+            "rhcsa-ex200",
+            "comptia-linux-plus-xk0-005",
+            "rhce-ex294",
+            "lpic-2-linux-engineer"
+          ]
+        },
+        {
+          "id_ruta": "ruta-redes-seguridad-perimetral-asir-smr",
+          "titulo_puesto": "Ingeniero de Redes y Seguridad Perimetral",
+          "perfil_origen": "ASIR/SMR",
+          "descripcion_corta": "Itinerario que parte de una base sólida de networking con CCNA y evoluciona hacia la seguridad perimetral con firewalls de nueva generación y redes en la nube. Pensado para quienes quieren especializarse en el límite entre redes y ciberseguridad.",
+          "consejo_itinerario": "CCNA es la base innegociable de esta ruta: después de consolidarla, elige un fabricante de firewall (Palo Alto con PCNSA es un buen punto de partida por su demanda en el mercado) antes de abrir el abanico a otros, y cierra con redes avanzadas en AWS para no quedarte solo en el mundo on-premise.",
+          "pasos_certificaciones": [
+            "comptia-network-plus-n10-008",
+            "ccna-200-301",
+            "paloalto-pcnsa",
+            "fortinet-fcp-network-security",
+            "aws-advanced-networking-specialty"
+          ]
+        }
+      ]
+}

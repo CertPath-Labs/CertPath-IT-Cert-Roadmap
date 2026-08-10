@@ -1,0 +1,11 @@
+# Reglas de Proyecto para CertPath (Flutter)
+
+- Nombre del proyecto: CertPath: IT Cert Roadmap.
+- Framework: Flutter / Dart con Material 3.
+- Idioma de respuesta con el usuario: Español.
+- Estilo de código:
+  - Mantén el código limpio, bien comentado y estructurado.
+  - Para la UI, prioriza colores oscuros neón (Fondo #0F172A, Tarjetas #1E293B, Acentos #6366F1 y #10B981).
+  - Asegúrate de mantener la compatibilidad offline usando SharedPreferences.
+  - No elimines funcionalidad existente sin pedir confirmación.
+  - Si modificas `lib/main.dart`, mantén la estructura de internacionalización (i18n).

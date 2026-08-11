@@ -25,4 +25,4 @@ We may update our Privacy Policy from time to time. You are advised to review th
 
 ### 6. Contact Us
 If you have any questions about this Privacy Policy, you can contact us at:
-- **Email:** javier@kronoops.com
+- **Email:** billygun97@gmail.com

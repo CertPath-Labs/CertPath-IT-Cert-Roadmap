@@ -6,6 +6,12 @@ A mobile companion application designed to help IT students and professionals na
 
 ---
 
+<p align="center">
+  <img src="assets/preview.png" alt="CertPath App Preview" width="300" />
+</p>
+
+---
+
 ## 📱 Features
 
 - **Certification Roadmaps:** Structured paths for Cloud, Systems, Networking, and DevOps.
